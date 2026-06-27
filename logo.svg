@@ -1,0 +1,13 @@
+<svg width="360" height="90" viewBox="0 0 360 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="10" y1="10" x2="85" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <path d="M58 8L22 28C16 31 12 38 12 45v2c0 8 4 15 12 19l34 18 12-22-32-17 32-18L58 8Z" fill="url(#g)"/>
+  <path d="M38 82l36-20c6-3 10-10 10-17v-2c0-8-4-15-12-19L38 6 26 28l32 17-32 18 12 19Z" fill="url(#g)" opacity=".9"/>
+  <text x="28" y="53" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#ffffff">&lt;/&gt;</text>
+  <text x="106" y="39" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" letter-spacing="2" fill="#F8FAFC">SOFTWARE</text>
+  <text x="106" y="70" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="12" fill="#A855F7">UNIQUE</text>
+</svg>
